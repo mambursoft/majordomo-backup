@@ -1,0 +1,9 @@
+{
+  "name": "backup",
+  "version": "1.0.0",
+  "title": "backup",
+  "description": "MajorDoMo module: backup",
+  "author": "mambursoft",
+  "license": "MIT",
+  "min_php": "7.3"
+}
